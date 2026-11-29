@@ -1,0 +1,819 @@
+{
+ "sources": {
+  "GHGP": {
+   "short": "GHG Protocol",
+   "name": "GHG Protocol, IPCC Global Warming Potential Values, version 2.0 (7 Aug 2024)",
+   "tier": "Official standard body",
+   "url": "https://ghgprotocol.org/sites/default/files/2024-08/Global-Warming-Potential-Values%20%28August%202024%29.pdf",
+   "covers": "AR4, AR5, AR6 \u00b7 100-year only"
+  },
+  "AR6SM": {
+   "short": "IPCC AR6 SM 7.SM.7",
+   "name": "IPCC AR6 WGI, Chapter 7 Supplementary Material, Table 7.SM.7",
+   "tier": "IPCC report",
+   "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_FGD_Chapter07_SM.pdf",
+   "covers": "AR6 \u00b7 20- and 100-year; its CH4 and N2O values leave out chemical adjustments"
+  },
+  "AR6WS": {
+   "short": "IPCC AR6 authors' slides",
+   "name": "IPCC AR6 WGI authors, Workshop on Emission Metrics (UNFCCC-hosted slides)",
+   "tier": "IPCC authors",
+   "url": "https://unfccc.int/sites/default/files/resource/IPCC%20Workshop%20on%20Emission%20Metrics%20-%20WGI%20perspectives.pdf",
+   "covers": "AR6 methane 100-year: fossil 29.8, non-fossil 27.0"
+  },
+  "AR5T": {
+   "short": "IPCC AR5 Table 8.A.1",
+   "name": "IPCC AR5 WGI, Chapter 8, Appendix 8.A, Table 8.A.1",
+   "tier": "IPCC report",
+   "url": "https://www.ipcc.ch/pdf/assessment-report/ar5/wg1/WG1AR5_Chapter08_FINAL.pdf",
+   "covers": "AR5 \u00b7 20- and 100-year; climate-carbon feedbacks included for CO2 only"
+  }
+ },
+ "gases": [
+  {
+   "id": "co2",
+   "name": "Carbon dioxide",
+   "formula": "CO2",
+   "cls": "CO2",
+   "v": {
+    "ar4_20": {
+     "readings": []
+    },
+    "ar4_100": {
+     "readings": []
+    },
+    "ar5_20": {
+     "readings": []
+    },
+    "ar5_100": {
+     "readings": []
+    },
+    "ar6_20": {
+     "readings": []
+    },
+    "ar6_100": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "ch4f",
+   "name": "Methane, fossil origin",
+   "formula": "CH4",
+   "cls": "CH4",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 25
+      }
+     ],
+     "note": "AR4 has one methane value. GHG Protocol prints it on the non-fossil row and marks fossil as N/A. Using 25 for fossil methane is the usual practice; confirm with the reporting rule you follow."
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 30
+      },
+      {
+       "s": "AR5T",
+       "v": 30
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 85
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 29.8
+      },
+      {
+       "s": "AR6WS",
+       "v": 29.8
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    },
+    "ar6_20": {
+     "readings": [],
+     "note": "The exact AR6 20-year methane values sit in Table 7.15, which could not be reached. Secondary sources show about 83 (fossil) and about 81 (non-fossil), rounded. Not used until the printed values are read.",
+     "hold": true
+    }
+   }
+  },
+  {
+   "id": "ch4n",
+   "name": "Methane, non-fossil origin",
+   "formula": "CH4",
+   "cls": "CH4",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 25
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 28
+      }
+     ],
+     "note": "Table 8.A.1 prints fossil methane only, so this value rests on the GHG Protocol document alone."
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 27.0
+      },
+      {
+       "s": "AR6WS",
+       "v": 27.0
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    },
+    "ar5_20": {
+     "readings": [],
+     "note": "Table 8.A.1 prints fossil methane only; the non-fossil 20-year value is not loaded yet."
+    },
+    "ar6_20": {
+     "readings": [],
+     "note": "See fossil methane: exact 20-year value not yet read from Table 7.15.",
+     "hold": true
+    }
+   }
+  },
+  {
+   "id": "n2o",
+   "name": "Nitrous oxide",
+   "formula": "N2O",
+   "cls": "N2O",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 298
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 265
+      },
+      {
+       "s": "AR5T",
+       "v": 265
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 264
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 273
+      },
+      {
+       "s": "AR6SM",
+       "v": 273
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 273
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "hfc23",
+   "name": "HFC-23",
+   "formula": "CHF3",
+   "cls": "HFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 14800
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 12400
+      },
+      {
+       "s": "AR5T",
+       "v": 12400
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 10800
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 14600
+      },
+      {
+       "s": "AR6SM",
+       "v": 14600
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 12400
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "hfc32",
+   "name": "HFC-32",
+   "formula": "CH2F2",
+   "cls": "HFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 675
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 677
+      },
+      {
+       "s": "AR5T",
+       "v": 677
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 2430
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 771
+      },
+      {
+       "s": "AR6SM",
+       "v": 771
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 2690
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "hfc125",
+   "name": "HFC-125",
+   "formula": "C2HF5",
+   "cls": "HFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 3500
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 3170
+      },
+      {
+       "s": "AR5T",
+       "v": 3170
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 6090
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 3740
+      },
+      {
+       "s": "AR6SM",
+       "v": 3740
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 6740
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "hfc134a",
+   "name": "HFC-134a",
+   "formula": "CH2FCF3",
+   "cls": "HFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 1430
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 1300
+      },
+      {
+       "s": "AR5T",
+       "v": 1300
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 3710
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 1530
+      },
+      {
+       "s": "AR6SM",
+       "v": 1530
+      }
+     ],
+     "note": "One data website lists 1,526 for AR6. The GHG Protocol document and Table 7.SM.7 both print 1,530, so 1,530 is used."
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 4140
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "hfc143a",
+   "name": "HFC-143a",
+   "formula": "CH3CF3",
+   "cls": "HFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 4470
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 4800
+      },
+      {
+       "s": "AR5T",
+       "v": 4800
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 6940
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 5810
+      },
+      {
+       "s": "AR6SM",
+       "v": 5810
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 7840
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "hfc152a",
+   "name": "HFC-152a",
+   "formula": "CH3CHF2",
+   "cls": "HFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 124
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 138
+      },
+      {
+       "s": "AR5T",
+       "v": 138
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 506
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 164
+      },
+      {
+       "s": "AR6SM",
+       "v": 164
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 591
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "cf4",
+   "name": "PFC-14 (carbon tetrafluoride)",
+   "formula": "CF4",
+   "cls": "PFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 7390
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 6630
+      },
+      {
+       "s": "AR5T",
+       "v": 6630
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 4880
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 7380
+      },
+      {
+       "s": "AR6SM",
+       "v": 7380
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 5300
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "c2f6",
+   "name": "PFC-116 (hexafluoroethane)",
+   "formula": "C2F6",
+   "cls": "PFCs",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 12200
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 11100
+      },
+      {
+       "s": "AR5T",
+       "v": 11100
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 8210
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 12400
+      },
+      {
+       "s": "AR6SM",
+       "v": 12400
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 8940
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "sf6",
+   "name": "Sulphur hexafluoride",
+   "formula": "SF6",
+   "cls": "SF6",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 22800
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 23500
+      },
+      {
+       "s": "AR5T",
+       "v": 23500
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 17500
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 24300
+      },
+      {
+       "s": "AR6SM",
+       "v": 25200
+      }
+     ],
+     "note": "Two readings of AR6 differ: the GHG Protocol document prints 24,300 and Table 7.SM.7 prints 25,200. The main table (7.15) could not be reached to settle it."
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 18300
+      }
+     ],
+     "note": "Held with the 100-year value: the same table lineage is in question until the SF6 difference is settled.",
+     "hold": true
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  },
+  {
+   "id": "nf3",
+   "name": "Nitrogen trifluoride",
+   "formula": "NF3",
+   "cls": "NF3",
+   "v": {
+    "ar4_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 17200
+      }
+     ]
+    },
+    "ar5_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 16100
+      },
+      {
+       "s": "AR5T",
+       "v": 16100
+      }
+     ]
+    },
+    "ar5_20": {
+     "readings": [
+      {
+       "s": "AR5T",
+       "v": 12800
+      }
+     ]
+    },
+    "ar6_100": {
+     "readings": [
+      {
+       "s": "GHGP",
+       "v": 17400
+      },
+      {
+       "s": "AR6SM",
+       "v": 17400
+      }
+     ]
+    },
+    "ar6_20": {
+     "readings": [
+      {
+       "s": "AR6SM",
+       "v": 13400
+      }
+     ]
+    },
+    "ar4_20": {
+     "readings": []
+    }
+   }
+  }
+ ]
+}

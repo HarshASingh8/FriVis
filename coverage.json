@@ -1,0 +1,1539 @@
+{
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Climate Science for Decision-Makers",
+   "points": [
+    [
+     "Earth’s energy balance, greenhouse effect, and radiative forcing",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon cycle, CO2, methane, nitrous oxide, F-gases, aerosols, and land-use feedbacks",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Global Warming Potential: GWP-100 versus GWP-20 and appropriate use cases",
+     "ref",
+     "Gas library shows GWP-20 and GWP-100 side by side. Reports use the 100-year value."
+    ],
+    [
+     "Climate sensitivity, overshoot, tipping points, and irreversible risks",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon budgets, remaining carbon budget, and IPCC AR6 findings",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Mitigation, adaptation, resilience, and residual emissions",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate uncertainty, scenario thinking, attribution science, and decision-making under deep uncertainty",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate justice, equity dimensions, loss and damage, and adaptation finance gaps",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "title": "International Climate Governance & Diplomacy",
+   "points": [
+    [
+     "UNFCCC, Kyoto Protocol, CDM, Paris Agreement, and COP process",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "1.5°C versus 2°C pathways and the mitigation hierarchy",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "NDCs, long-term strategies, Global Stocktake, and implementation gaps",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Article 6.2 cooperative approaches, Article 6.4 mechanism, and corresponding adjustments",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate diplomacy, trade, technology transfer, and climate finance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate clubs and minilateral agreements (e.g., First Movers Coalition)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "India’s Panchamrit, LT-LEDS, net-zero-by-2070 commitment, and delivery challenges",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Corporate, investor, subnational, and supply-chain climate action",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Corporate Governance, Ethics, Organizational Design, and Change Management",
+   "points": [
+    [
+     "Board oversight, ESG committees, executive incentives, and accountability",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Business ethics, anti-bribery, whistleblower protection, and ISO 37001",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Tax transparency, responsible lobbying, data privacy, and algorithmic accountability (Responsible AI)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Stakeholder engagement and materiality matrices",
+     "built",
+     "Double materiality scoring (impact and financial, 1 to 5, your threshold) with a ranked list. Stakeholder consultation itself happens outside the app; FriVis scores what you enter."
+    ],
+    [
+     "The Messy Reality: Organizational change management, breaking silos, and aligning the CFO, CPO, and CSO for ESG execution",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Corporate GHG Accounting — Scope 1 and Scope 2",
+   "points": [
+    [
+     "GHG Protocol Corporate Standard and accounting principles",
+     "built",
+     "Report follows the GHG Protocol and carries the content a compliant report must have (period, gases, Scope 3 statement, exclusions, base-year emissions, market-based note). Checked by automated text tests against that list. A draft in FriVis's own format, not a verified inventory."
+    ],
+    [
+     "Organizational boundaries: equity-share, financial-control, and operational-control approaches",
+     "guided",
+     "Asks which consolidation approach you use and explains each. Does not yet consolidate entities by share or control."
+    ],
+    [
+     "Base year, recalculation policy, and inventory governance",
+     "guided",
+     "Asks for the base year. No recalculation engine yet."
+    ],
+    [
+     "Scope 1: stationary combustion, mobile combustion, process emissions, fugitive emissions, and F-gas management",
+     "guided",
+     "Fuel (stationary and mobile) and refrigerant leaks are calculated. Process and fugitive emissions are flagged as not calculated, with what to collect."
+    ],
+    [
+     "Scope 2: location-based versus market-based methods",
+     "built",
+     "Scope 2 location-based and market-based are calculated. The residual-mix factor is not loaded."
+    ],
+    [
+     "Renewable electricity: PPAs, green tariffs, group captive, green open access, I-RECs, and EACs",
+     "guided",
+     "Asks for contracts and certificates by instrument. Group captive and I-REC detail is not modelled."
+    ],
+    [
+     "Emission-factor databases: IPCC, CEA India grid factors, DEFRA, EPA, ecoinvent, and supplier factors",
+     "guided",
+     "US EPA tables and the India grid factor (CEA, FY 2025-26) are loaded, with status labels. IPCC, DEFRA, ecoinvent are not."
+    ],
+    [
+     "Data hierarchy, uncertainty, completeness, documentation, and audit trails",
+     "guided",
+     "Every line carries a basis label. The report opens with a status section, a typed assumptions register, a split of tonnes by data quality (records, derived, plant map, own estimate) and a plus or minus 25 percent sensitivity illustration. This is not a formal ISO 14064-1 uncertainty assessment."
+    ],
+    [
+     "GHG inventory quality controls and management review",
+     "guided",
+     "Reviewer and approval states exist. No automatic quality checks yet."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Scope 3 Value-Chain Emissions & The SME Squeeze",
+   "points": [
+    [
+     "Scope 3 categories 1–15: upstream and downstream boundaries",
+     "built",
+     "All 15 categories appear with a data path for each."
+    ],
+    [
+     "Materiality screening, prioritization, and relevance testing",
+     "built",
+     "Screening is shown in two ways: categories often relevant to your industry are marked, and the report ranks the categories you calculated by size so the biggest are chased first."
+    ],
+    [
+     "Calculation methods: spend-based, average-data, hybrid, and supplier-specific",
+     "built",
+     "Spend-based (US EPA supply-chain factors, 94 industries, 2022 US dollars), average-data (your factor and its source), activity-based and supplier-figure methods all work. Spend-based is the least accurate and is labelled so."
+    ],
+    [
+     "Primary data, secondary data, proxies, and spend-based estimates",
+     "built",
+     "Each line is labelled measured, supplier figure, average-data or spend-based estimate; spend rows say they are the lowest accuracy."
+    ],
+    [
+     "Category 1: purchased goods and services; supplier engagement and allocation",
+     "built",
+     "Spend-based estimate, average-data (quantity times your factor), or supplier figures. The report adds double-counting and boundary checks."
+    ],
+    [
+     "Categories 2–8: capital goods, fuel/energy, transport, waste, travel, commuting, and leased assets",
+     "built",
+     "All of categories 2 to 8 are calculated: capital goods (spend or average-data), fuel- and energy-related (well-to-tank factors you supply, transmission losses), transport, waste, travel, commuting, leased assets (energy use at the grid factor you choose)."
+    ],
+    [
+     "Categories 9–12: downstream transport, product use, end-of-life, and processing",
+     "guided",
+     "Categories 9 and 12 are calculated. Categories 10 and 11 accept figures only."
+    ],
+    [
+     "Categories 13–15: downstream leased assets, franchises, and investments",
+     "guided",
+     "Categories 13 and 14 are calculated from energy use or your factors; category 15 uses the PCAF share method from the amounts you enter. Franchise and portfolio data quality depends on what you supply."
+    ],
+    [
+     "Double counting, boundary errors, data gaps, and methodological consistency",
+     "gap",
+     "No automated check for double counting or boundary errors."
+    ],
+    [
+     "Supplier data-sharing agreements, confidentiality, and incentive design",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "The Messy Reality: The \"SME supply chain squeeze,\" managing customer questionnaires, and implementing supplier capacity-building programs instead of just mandating data",
+     "guided",
+     "The EU value-chain cap rule, a customer-questionnaire readiness check and a supplier-coverage table (spend share with a code of conduct, data and audits) are built. Supplier capacity-building is not."
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Product Carbon Footprints and Life-Cycle Assessment",
+   "points": [
+    [
+     "Life-cycle thinking and LCA fundamentals",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "ISO 14040 and ISO 14044: goal/scope, inventory, impact assessment, interpretation",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Cradle-to-gate, gate-to-gate, cradle-to-grave, and cradle-to-cradle",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Functional units, system boundaries, allocation, recycling, and uncertainty",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "ISO 14067 product carbon footprinting",
+     "built",
+     "Cradle-to-gate product carbon footprint from your bill of materials and an allocated share of site emissions. Not a verified ISO 14067 study, and no EPD is produced."
+    ],
+    [
+     "Product Category Rules, Environmental Product Declarations, and digital product passports",
+     "guided",
+     "Digital Product Passport readiness (checked against the source) and an EPD readiness table. No EPD or product category rule tools."
+    ],
+    [
+     "Biogenic carbon, land-use change, and circularity",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Scope 4 / avoided emissions: methodologies, debates, and strict limits on claims",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Product-level data architecture and supplier-specific carbon data",
+     "guided",
+     "Product-level bill of materials and supplier-specific factors can be entered per product. There is no database of products or suppliers."
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Carbon Data Architecture, Digital Tools & AI",
+   "points": [
+    [
+     "Carbon data architecture: IoT, metering, APIs, and data lineage",
+     "gap",
+     "No integrations, metering feeds or APIs. Data is entered by hand."
+    ],
+    [
+     "The Messy Reality: Navigating the ESG SaaS vendor landscape (specialized platforms vs. ERP modules) and the pain points of ERP integration (SAP, Oracle)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Cybersecurity and data privacy in ESG data management (InfoSec coordination)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "AI in ESG: use cases, model risk, human oversight, and greenwashing controls",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Digital XBRL tagging, audit trails, and disclosure automation",
+     "gap",
+     "No XBRL tagging."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Global & Indian Sustainability Reporting Frameworks: BRSR, ESRS, ISSB & GRI",
+   "points": [
+    [
+     "Evolution of ESG reporting in India and the nine NGRBC principles",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "SEBI BRSR applicability, leadership indicators, and disclosure requirements",
+     "guided",
+     "BRSR applicability is decided by a rule. The BRSR format itself is not filled in."
+    ],
+    [
+     "BRSR Core KPIs and value-chain disclosures (applicable to top 250 listed entities from FY2025–26)",
+     "guided",
+     "Rule and nine-attribute readiness table. KPIs are not computed except GHG and energy figures."
+    ],
+    [
+     "Value-chain nuance: distinguishing individual partners (≥2% of purchases/sales) from the optional 75% overall coverage cap",
+     "guided",
+     "The 2025 relaxation to voluntary is encoded. The 2 percent and 75 percent coverage nuance is not."
+    ],
+    [
+     "GRI Universal Standards and sector standards",
+     "guided",
+     "GRI 305 cross-reference plus a GRI readiness table. Readiness check only: what it asks for, what FriVis holds, what to collect. Not a filing."
+    ],
+    [
+     "ISSB (IFRS S1 and IFRS S2) and climate-related financial-effect interoperability",
+     "guided",
+     "IFRS S2 mapping line, ISSB readiness table (checked against the source) and a \"needs checking\" rule."
+    ],
+    [
+     "TCFD’s legacy: recognizing TCFD disbanded in Oct 2023, while teaching its four foundational pillars (governance, strategy, risk, metrics) as the core incorporated into ISSB standards",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "SASB industry standards and investor-focused metrics",
+     "gap",
+     "SASB mapping is not built."
+    ],
+    [
+     "ESRS and CSRD: double materiality, impact vs. financial materiality, and value-chain reporting",
+     "guided",
+     "CSRD rules and an ESRS readiness table exist, and a double materiality scoring tool is built. The ESRS data-point set is not collected."
+    ],
+    [
+     "Revised ESRS and Omnibus changes: reduced datapoints, narrower scope, and value-chain cap",
+     "built",
+     "The Omnibus thresholds and the value-chain cap are encoded as rules, with sources. Law-firm and audit-firm summaries report the revised ESRS (2026/1563) in the Official Journal on 21 September 2026, in force 10 November 2026, applying to financial years from 1 January 2027. The Official Journal text itself was not opened."
+    ],
+    [
+     "Practical mapping across GRI, ISSB, ESRS, BRSR, and customer questionnaires",
+     "guided",
+     "A short framework mapping table exists. No full cross-framework map."
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "title": "ESG Assurance and Internal Controls",
+   "points": [
+    [
+     "Difference between assessment, verification, and assurance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "BRSR Core compliance: strictly defining SEBI's requirement as \"assessment or assurance\" (not defaulting simply to reasonable assurance), noting value-chain assessment/assurance is voluntary from FY2026–27",
+     "guided",
+     "Rule text states the assessment-or-assurance wording. Provider status is asked."
+    ],
+    [
+     "Assurance standards: ISAE 3000, ISAE 3410, AA1000AS, and ISSA 5000",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Limited versus reasonable assurance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Distinguishing independent assurance of sustainability disclosures from ISO management-system certification (ISO 14001, ISO 50001, ISO 45001)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Internal controls, evidence retention, management review, and restatement policy",
+     "guided",
+     "Evidence register and approval states. No retention or restatement policy tool."
+    ],
+    [
+     "Building a BRSR data-control environment and an assurance-ready evidence pack",
+     "guided",
+     "Evidence register lists the documents behind each number."
+    ],
+    [
+     "ESG data governance: continuous improvement cycles and maturity models",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Sustainable procurement and supplier qualification",
+     "guided",
+     "A supplier table scores coverage of code of conduct, data and audits by spend. No questionnaires are sent and no supplier portal exists."
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Claims, Communication, and Greenwashing Defence",
+   "points": [
+    [
+     "Claims hierarchy: reduction, avoidance, removal, inset, offset, and retirement",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon-neutral, net-zero, climate-positive, and nature-positive claims",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Product claims, marketing claims, and substantiation evidence",
+     "gap",
+     "No claims register or substantiation checker."
+    ],
+    [
+     "Greenwashing: comparative claims, lifecycle claims, and evidence requirements",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "India: SEBI norms, CCPA Green Claims Guidelines, and ASCI guidance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "EU Regulatory split: the operative Empowering Consumers for the Green Transition Directive versus the proposed EU Green Claims Directive (status monitoring)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Greenhushing, disclosure risk, reputational risk, and claims governance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Legal review, marketing controls, and crisis communication for stakeholder trust",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Environmental Performance, Land, & Nature-Based Solutions",
+   "points": [
+    [
+     "Water accounting, water stress, and ISO 14046 water footprinting (WRI Aqueduct, ZLD)",
+     "built",
+     "Water accounting from your meter figures: withdrawal, discharge, recycled water and consumption, with water-stress flag by source. No live stress map (WRI Aqueduct) is loaded."
+    ],
+    [
+     "Biodiversity, ecosystem services, and nature-related dependencies (Kunming-Montreal, TNFD, SBTN)",
+     "guided",
+     "TNFD readiness table only. No nature assessment or dependency screening."
+    ],
+    [
+     "Forests, land use, agriculture, soil carbon, regenerative practices, and SBTi FLAG",
+     "guided",
+     "Land and soil sources are flagged as not calculated, with what to collect."
+    ],
+    [
+     "Nature-based solutions, carbon projects, integrity safeguards, and MRV for removals",
+     "gap",
+     "Nature-based project tools are not built."
+    ],
+    [
+     "Climate vulnerability assessments at asset and facility level, business continuity, and supply-chain disruption",
+     "gap",
+     "Climate vulnerability assessment is not built."
+    ],
+    [
+     "Physical-risk resilience, adaptation investment, and parametric insurance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Blended finance, water stewardship, blue bonds, and measuring nature outcomes",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Avoiding nature-washing and weak biodiversity claims",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Air pollutants (PM, SOx, NOx, VOCs), hazardous waste, circular economy, and chemicals (RoHS/REACH)",
+     "guided",
+     "Stack air-emission mass from concentration, flow and hours against the limit you enter, plus a hazardous-waste log. Chemicals compliance (RoHS, REACH) is not built."
+    ],
+    [
+     "Pollution control, environmental incidents, and remediation",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Social Responsibility and Just Transition",
+   "points": [
+    [
+     "Human-rights due diligence: UNGPs, OECD Guidelines, and supply-chain laws",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Free, Prior, and Informed Consent (FPIC) and Indigenous peoples' rights",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Modern slavery, child labour, forced labour, and grievance mechanisms",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Occupational health and safety: ISO 45001 and incident management",
+     "built",
+     "Lost-time injury, total recordable and fatality rates from hours worked and incident counts. No incident register or ISO 45001 audit."
+    ],
+    [
+     "Living wages, working hours, freedom of association, and supplier labour standards",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Diversity, equity, inclusion, POSH compliance, and workplace wellbeing",
+     "built",
+     "Gender mix, hiring and attrition rates from headcounts. POSH compliance is not tracked."
+    ],
+    [
+     "India CSR under Section 135, CSR-1, and impact measurement",
+     "built",
+     "Section 135 test (net worth, turnover or profit thresholds) and the 2 percent spend from the figures you enter. The CSR-1 form and impact assessment are not produced."
+    ],
+    [
+     "Just transition: workers, communities, reskilling, and stakeholder engagement",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Social metrics, assurance, and credible impact claims",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 13,
+   "title": "India’s Environmental Compliance & EPR",
+   "points": [
+    [
+     "Environmental clearance, EIA, consent to establish, and consent to operate (including expansions)",
+     "guided",
+     "A compliance calendar lists clearances, consents and certificates by due date with overdue and due-soon flags. FriVis does not apply for or track the actual clearance process."
+    ],
+    [
+     "Annual environmental statements, Form V, and compliance calendars",
+     "guided",
+     "The calendar carries Form V and annual statement deadlines you enter. The form itself is not generated."
+    ],
+    [
+     "Extended Producer Responsibility: plastic packaging, e-waste, battery waste, and used oil",
+     "guided",
+     "India EPR readiness table (checked against the source). Obligations, targets and certificates are not calculated."
+    ],
+    [
+     "EPR certificates, registry obligations, audits, and traceability",
+     "gap",
+     "EPR certificates and registry are not built."
+    ],
+    [
+     "Renewable Purchase Obligations, RECs, and renewable-energy procurement",
+     "guided",
+     "Renewable certificates are captured as a Scope 2 instrument. Renewable purchase obligations are not built."
+    ],
+    [
+     "Green Credit Programme, carbon credits, and avoiding claim confusion",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Environmental liabilities, penalties, enforcement risk, and compliance governance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 14,
+   "title": "Industrial Energy Management, Auditing & Decarbonization",
+   "points": [
+    [
+     "Energy Conservation Act and Energy Conservation (Amendment) Act 2022",
+     "built",
+     "Designated-consumer duties are a rule with sources."
+    ],
+    [
+     "BEE mandate, Designated Consumers, and the 13 PAT sectors",
+     "guided",
+     "Asks if you are a designated consumer and checks the sector list held (to S.O. 2523(E) of 6 June 2023), with the 31 December 2026 reporting date reported by a legal-update summary of a BEE notice of 29 October 2026. The notice on BEE's own site was not read. A PAT table checks your specific energy consumption against the target you enter."
+    ],
+    [
+     "PAT cycles, ESCerts, trading, banking, and compliance",
+     "guided",
+     "ESCert position for one PAT cycle: certificates earned or to buy from your target and achieved specific energy. Trading, banking and the official BEE procedure are not built."
+    ],
+    [
+     "ISO 50001, metering, and energy-management systems",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Energy audits: preliminary, detailed and investment-grade assessments",
+     "guided",
+     "Desk-based audit report from your bills and your plant map, with a verdict on every utility and the measures for each. It is not a site walk-through or an investment-grade audit."
+    ],
+    [
+     "Energy baselines, normalization, energy-performance indicators, specific energy consumption, and benchmarking",
+     "guided",
+     "Specific energy consumption is calculated. Normalisation and benchmarks are not."
+    ],
+    [
+     "Electricity bill analysis, demand charges, power factor, and tariff benchmarking/optimization",
+     "guided",
+     "Bills are scanned from pasted text, a spreadsheet or (on the published page) a photo, and you confirm each value. Monthly pattern, peak and average price, demand against contract, power factor and capacitor sizing (kVAr). Tariff benchmarking and optimisation are not built."
+    ],
+    [
+     "Motors, pumps, fans, compressors and variable-frequency drives",
+     "guided",
+     "Pumps, fans, motors and compressors are drawn on the plant map and checked: motor efficiency class, throttling, unloaded running, leakage, pressure and specific power, with variable-speed measures sized by physical formulas from your inputs. Selection of new equipment and site audits are not built."
+    ],
+    [
+     "Boilers, steam systems, furnaces, thermic-fluid heaters and waste-heat recovery",
+     "guided",
+     "Boilers, thermic-fluid heaters and fired furnaces are drawn on the plant map: combustion efficiency from flue gas and oxygen, heat-recovery and air-trim measures. Steam-trap surveys and detailed waste-heat studies are not built."
+    ],
+    [
+     "HVAC, refrigeration, cooling towers and compressed-air optimization",
+     "guided",
+     "Chillers, cooling towers, air conditioning and compressed air are drawn on the plant map and checked (power per tonne of refrigeration, tower effectiveness, part-load running). Measures come from the library and from your plant data. Detailed HVAC design is not built."
+    ],
+    [
+     "Measurement and Verification (M&V), including IPMVP and savings verification",
+     "built",
+     "IPMVP-style savings: baseline adjusted for a driver (production or weather) with a fixed share, giving avoided energy. It is only as good as the baseline data you enter."
+    ],
+    [
+     "Energy conservation measure (ECM) identification, prioritization and financial evaluation",
+     "guided",
+     "Measures come from the equipment on your plant map and your industry, each with the rule behind its saving; the ones with enough data get a saving, a value and an emissions figure. Savings on the same equipment can overlap and need a measured study before capital is committed."
+    ],
+    [
+     "Payback, NPV, IRR, lifecycle cost and implementation risk",
+     "built",
+     "Payback, NPV and IRR are calculated for each measure from your inputs. Implementation risk is not scored."
+    ]
+   ]
+  },
+  {
+   "n": 15,
+   "title": "India’s Carbon Credit Trading Scheme (CCTS)",
+   "points": [
+    [
+     "Indian Carbon Market architecture: BEE, Grid India registry, CERC, and National Steering Committee",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "CCTS Compliance Mechanism: obligated entities, GEI targets, gate-to-gate boundaries, and Compliance Carbon Credit (CCC) issuance",
+     "guided",
+     "CCTS position from your intensity target and achieved intensity: credits earned or needed. Targets and baselines are not loaded, and the official scheme rules govern."
+    ],
+    [
+     "CCTS Offset Mechanism: non-obligated entities, project registration, validation, verification, and issuance",
+     "guided",
+     "Voluntary offset mechanism is noted by rule. Project registration is not built."
+    ],
+    [
+     "Clear distinction between compliance CCCs and offset CCCs",
+     "ref",
+     "The rules register distinguishes the two mechanisms."
+    ],
+    [
+     "CERC’s CCC market mechanics: purchase-and-sale regulations, transaction procedures, exchange mechanisms, and settlement (distinguishing draft procedures from notified regulations)",
+     "gap",
+     "CERC market mechanics are not built."
+    ],
+    [
+     "Transition from PAT to CCTS: aluminium, cement, chlor-alkali, petrochemicals, refineries, pulp/paper, textiles",
+     "built",
+     "Sector matching covers aluminium, cement, chlor-alkali, petrochemicals, refineries, pulp and paper, textiles, with steel and fertilisers flagged."
+    ],
+    [
+     "Thermal power’s separate treatment and future sector expansion",
+     "gap",
+     "Thermal power treatment is not built."
+    ],
+    [
+     "MRV, ACVAs, registries, trading, surrender, and integrity controls",
+     "gap",
+     "MRV, registries and surrender are not built."
+    ]
+   ]
+  },
+  {
+   "n": 16,
+   "title": "Compliance and Voluntary Carbon Markets & Project Development",
+   "points": [
+    [
+     "Compliance markets: EU ETS, China ETS, India CCTS, and regional schemes",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Voluntary carbon markets: Verra VCS, Gold Standard, ACR, CAR, and GCC",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon credit pricing dynamics and market outlook",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon project identification, baseline development, additionality, and feasibility",
+     "gap",
+     "Project identification and baseline tools are not built."
+    ],
+    [
+     "Project Design Documents (PDDs), validation, verification, and registry processes",
+     "gap",
+     "PDD tools are not built."
+    ],
+    [
+     "Project types: nature-based solutions, cookstoves, renewables, industrial projects, and removals",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon integrity: additionality, permanence, leakage, robust quantification, and safeguards",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "ICVCM Core Carbon Principles, registries, retirement, cancellation, and claims",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Links to Article 6 authorization and corresponding adjustment practicalities for Indian developers",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Carbon insets, insetting, and value-chain decarbonization",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 17,
+   "title": "Carbon Borders, Supply-Chain Law, and Trade Policy",
+   "points": [
+    [
+     "EU CBAM definitive regime (active 1 January 2026): authorised CBAM declarant status, certificate purchase, quarterly holding requirements, and annual surrender",
+     "guided",
+     "CBAM rule, data pack, and a per-tonne embedded-emissions table by product line, with a CSV. Not the official EU template. Declarant, certificate and quarterly steps are listed, not run."
+    ],
+    [
+     "CBAM scope nuances: the 50-tonne annual mass threshold (applying to cement, iron/steel, aluminium, and fertilizers) versus always-in-scope sectors (electricity and hydrogen)",
+     "guided",
+     "Asks for customs codes. The 50-tonne threshold is stated. The always-in-scope sectors are not modelled."
+    ],
+    [
+     "UK CBAM, EU Deforestation Regulation, and due-diligence requirements",
+     "guided",
+     "EU Deforestation Regulation and CSDDD readiness tables (checked against the source). UK CBAM is not built."
+    ],
+    [
+     "US trade and industrial policy: IRA clean-energy incentives, subsequent amendments, tax-credit phase-outs, and supply-chain restrictions (strictly distinct from carbon border mechanisms)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Exporter data readiness: supplier declarations, electricity emissions, production data, and evidence",
+     "guided",
+     "Data pack lists what exporters need, and the per-product table covers direct, electricity and precursor emissions. The EU method uses a functional unit, so convert before submitting. Supplier declarations are not generated."
+    ],
+    [
+     "Contractual allocation of CBAM costs, trade policy, carbon leakage, and industrial competitiveness",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "title": "Climate Risk, Scenario Analysis, M&A Due Diligence and Taxonomies",
+   "points": [
+    [
+     "Physical climate risks (acute/chronic) and transition risks (policy, tech, market, legal, reputational)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate litigation risks (board-level liability and greenwashing lawsuits)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "ESG due diligence in M&A, environmental liabilities, legacy contamination, and post-acquisition integration",
+     "gap",
+     "M&A due diligence is not built."
+    ],
+    [
+     "Stranded assets, impairment, reserves, and asset retirement",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate scenario analysis, NGFS scenarios, stress testing, and financial materiality",
+     "guided",
+     "The climate risk register scores likelihood and impact by time horizon. No NGFS scenario data and no financial modelling are loaded."
+    ],
+    [
+     "Climate-adjusted forecasting, capex, valuation, cost of capital, and credit risk",
+     "guided",
+     "An internal carbon price applied to your Scope 1 and 2 emissions shows the cost at your price. Valuation and credit-risk models are not built."
+    ],
+    [
+     "RBI’s climate finance and climate-risk management directions (commercial bank and NBFC frameworks)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate risk integration into enterprise risk management (ERM)",
+     "built",
+     "Risk register with likelihood, impact, horizon, banding and ranking, usable as an input to enterprise risk management."
+    ],
+    [
+     "India’s climate-finance taxonomy: tracking the draft framework and separating future sectoral annexures from final, notified law",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "EU Taxonomy, DNSH criteria, and minimum safeguards",
+     "guided",
+     "EU Taxonomy readiness table only. No eligibility or alignment screening."
+    ],
+    [
+     "Green, social, blue, sustainability, and transition bonds; RBI green-deposit framework",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Sustainability-linked loans, KPIs, coupon step-ups, debt-for-nature swaps, and blended finance",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "title": "Financed Emissions & Financial Institutions Playbook",
+   "points": [
+    [
+     "Banks, asset managers, insurers, and development finance institutions (including sovereign wealth/pension funds)",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "PCAF methodology, attribution factors, and data-quality scoring",
+     "built",
+     "PCAF attribution (outstanding amount over the denominator) and data-quality score per holding, with weighted score. Emission factors for holdings are your input."
+    ],
+    [
+     "Asset classes: listed equity, corporate bonds, business loans, unlisted equity, project finance, real estate, mortgages, motor-vehicle loans, sovereign debt, and structured products",
+     "gap",
+     "Asset-class methods are not built."
+    ],
+    [
+     "Insurance-associated emissions, underwriting, catastrophe modelling, and claims volatility",
+     "gap",
+     "Insurance-associated emissions are not built."
+    ],
+    [
+     "Portfolio coverage, data gaps, proxies, target setting, and portfolio alignment",
+     "guided",
+     "Portfolio totals and data-quality coverage are shown. Portfolio alignment and target-setting are not built."
+    ],
+    [
+     "Transition finance, adaptation finance, stewardship, engagement, escalation, and divestment",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Climate-related disclosure and assurance for financial institutions",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 20,
+   "title": "Net-Zero Targets, Transition Plans & Capital Allocation",
+   "points": [
+    [
+     "SBTi near-term targets, long-term targets, net-zero standard, and FLAG guidance",
+     "guided",
+     "SBTi readiness table plus a target calculator: annual cut needed to hit your percentage by your year, compared with a path. The SBTi rates used are recalled, not verified."
+    ],
+    [
+     "The Messy Reality: SBTi validation process practicalities, queue waitlists, and strict rejection criteria",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Target-setting boundaries, base years, removals, and progress tracking",
+     "built",
+     "Base year, target year and percentage give the straight-line path, and current emissions are compared with it."
+    ],
+    [
+     "CDP, MSCI, Sustainalytics, S&P Global CSA, EcoVadis, and ESG ratings divergence",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Responding credibly to ratings, customer requests, and investor scrutiny",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Transition-plan governance and board accountability",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Core decarbonization levers: energy efficiency, electrification, renewable-electricity procurement, and fuel switching",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Marginal abatement cost curves (MACC) and abatement prioritization",
+     "built",
+     "Marginal abatement cost curve from the energy measures: cost per tonne, cut per year, cheapest first. Costs use your discount rate."
+    ],
+    [
+     "Green hydrogen, waste-heat recovery, CCUS, batteries, and industrial electrification",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Circular economy, materials efficiency, product redesign, and supplier decarbonization",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Emissions targets linked to green capex, brown-asset phase-out, and product strategy",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Financing needs, capital raising, investor communication, and IFRS S2-aligned financial disclosures",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Internal carbon pricing: shadow price, internal fee, and investment decision-making",
+     "built",
+     "Internal carbon price: cost of Scope 1 and 2 at your price, and how it changes the payback of each measure."
+    ],
+    [
+     "Building a five-year decarbonization roadmap with owners, budgets, KPIs, and milestones",
+     "built",
+     "Roadmap table with action, years, cut, capex and status, compared with the target gap. Owners and KPIs are fields you type."
+    ]
+   ]
+  },
+  {
+   "n": 21,
+   "title": "Hard-to-Abate & India-Critical Manufacturing",
+   "points": [
+    [
+     "Iron and steel: BF-BOF, DRI-EAF, hydrogen-based steel, scrap, and CCUS",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Cement: clinker substitution, alternative fuels, efficiency, CCS, and product redesign",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Aluminium: smelting emissions, inert anodes, recycled aluminium, and renewable power",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Chemicals, refining, and petrochemicals: feedstocks, process heat, electrification, and circularity",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "India-Critical Sectors: Playbooks for Textiles, Pharmaceuticals, Automotive, Ceramics, Glass, Fertilizers, and Pulp & Paper",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Sectoral boundaries, process emissions, and abatement-cost curves",
+     "guided",
+     "Process emissions are flagged as not calculated for each industry; a process input row accepts your factor. Sector abatement curves for steel or cement are not built."
+    ],
+    [
+     "Technology readiness, capex, policy dependence, and implementation sequencing",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 22,
+   "title": "Agriculture, Food Systems, and Land Use",
+   "points": [
+    [
+     "Scope 3 emissions in the food and beverage value chain",
+     "guided",
+     "Agriculture and food industries are tagged and Scope 3 spend-based factors exist for farming and food sectors. Sector-specific methods are not built."
+    ],
+    [
+     "Enteric fermentation, manure management, and synthetic fertilizer application",
+     "guided",
+     "Livestock and fertiliser sources are flagged as not calculated."
+    ],
+    [
+     "Soil health, regenerative agriculture metrics, and carbon sequestration verification",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Deforestation-free supply chains (EUDR alignment) and land-use change tracking",
+     "guided",
+     "EUDR readiness table (checked against the source). No land-use or deforestation tracking."
+    ],
+    [
+     "Precision agriculture, alternative proteins, and supply-chain resilience",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 23,
+   "title": "Transportation and Logistics",
+   "points": [
+    [
+     "Road freight: heavy-duty fleet electrification, hydrogen fuel cells, and charging infrastructure",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Aviation: Sustainable Aviation Fuel (SAF), e-fuels, and efficiency gains",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Maritime shipping: IMO targets, green methanol, ammonia, and route optimization",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Last-mile logistics, EV transitions, and Scope 3 transport data collection",
+     "built",
+     "Scope 3 transport categories 4 and 9 are calculated from tonnes and distance."
+    ],
+    [
+     "Corporate business travel decarbonization",
+     "built",
+     "Business travel (category 6) is calculated from distance and mode."
+    ]
+   ]
+  },
+  {
+   "n": 24,
+   "title": "Built Environment and Real Estate",
+   "points": [
+    [
+     "Green buildings: LEED, GRIHA, IGBC, embodied carbon, and operational carbon",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Building energy, HVAC, electrification, and demand response",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "The Messy Reality: Retrofit economics and overcoming the landlord-tenant split incentive",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Materials, construction, demolition, and circularity",
+     "guided",
+     "Construction materials and leased assets are flagged, with what to collect."
+    ],
+    [
+     "Real-estate climate risk, insurance, and resilience",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Portfolio decarbonization and green leasing",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 25,
+   "title": "Technology, Data Centres, and Digital Infrastructure",
+   "points": [
+    [
+     "Data-centre energy, PUE, WUE, and renewable procurement",
+     "guided",
+     "Data-centre electricity is calculated like any other. PUE and WUE are not."
+    ],
+    [
+     "Embodied emissions in servers, networks, and hardware",
+     "gap",
+     "Embodied emissions of hardware are not built."
+    ],
+    [
+     "Cloud, software, AI, and digital product carbon",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "E-waste, circularity, and supply-chain transparency",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ],
+    [
+     "Green software and emissions-aware computing",
+     "learn",
+     "Taught in the lessons. It is a concept to understand, not a software feature."
+    ]
+   ]
+  },
+  {
+   "n": 26,
+   "title": "Capstone: Build a Corporate Climate Program",
+   "points": [
+    [
+     "Select a company, sector, and geography",
+     "built",
+     "Choose company, sector and country from full lists."
+    ],
+    [
+     "Build a GHG inventory with Scope 1, Scope 2, and Scope 3 screening",
+     "built",
+     "Scope 1 and 2 inventory plus Scope 3 screening across 15 categories."
+    ],
+    [
+     "Conduct a materiality and climate-risk assessment",
+     "built",
+     "Materiality scoring and a climate risk register are built as separate parts."
+    ],
+    [
+     "Develop a product carbon footprint and supplier data plan",
+     "built",
+     "Product carbon footprint with bill of materials and supplier-data coverage table."
+    ],
+    [
+     "Build a BRSR Core and CBAM readiness pack",
+     "guided",
+     "BRSR Core readiness, CBAM data pack with per-product table, and framework readiness checks. They are readiness packs, not filings."
+    ],
+    [
+     "Model a CCTS compliance position and CCC strategy",
+     "guided",
+     "CCTS position and credit estimate built from your inputs. Strategy is yours to set."
+    ],
+    [
+     "Create a climate transition plan and financed-emissions estimate",
+     "guided",
+     "Target, roadmap and financed-emissions estimate (PCAF) are built. A formal transition plan document is not produced."
+    ],
+    [
+     "Develop a five-year net-zero roadmap with MACC, capex, KPIs, and owners",
+     "built",
+     "Target path, MACC, internal carbon price and roadmap with capex are built. Owners and KPIs are typed in."
+    ],
+    [
+     "Prepare an assurance-ready evidence index and disclosure pack",
+     "guided",
+     "Evidence register and the report as a disclosure pack. No evidence index linked to figures."
+    ],
+    [
+     "Draft a stakeholder communication and change management plan",
+     "gap",
+     "No communication or change plan."
+    ]
+   ]
+  }
+ ],
+ "blueprint": [
+  [
+   "Layer 1: User experience (four role workspaces)",
+   "guided",
+   "One login per company (username and password), then a dashboard that is that company's own, with Home, Data, Plant, Energy audit, Reports and Compliance. Separate role dashboards and inviting colleagues into one workspace are not built."
+  ],
+  [
+   "Layer 2: Company DNA and entity intelligence",
+   "guided",
+   "Company, industry (19 sectors, 142 industries), 250 countries, sites and boundary approach are collected. No entity tree or ownership model."
+  ],
+  [
+   "Layer 3: Applicability and regulatory intelligence",
+   "guided",
+   "Rules for BRSR, BRSR Core, CCTS, Energy Conservation Act (designated consumers), CBAM, CSRD and others, each with sources and a state (applies, from a later year, likely, needs checking, voluntary, not). Rules were checked on 26 November 2026; where only a secondary summary was read, the rule says so. Other countries are not judged."
+  ],
+  [
+   "Layer 4: Data ingestion and collaboration",
+   "guided",
+   "Bills and fuel invoices can be pasted as text, loaded from a spreadsheet (CSV) or typed; FriVis shows every value it read with the line it came from, and you confirm before anything is used. kVAh is never read as kWh. A photo of a bill is read by Claude on the published page, and you check every value. Other documents are attached, not read. No delegated requests."
+  ],
+  [
+   "Layer 5: Data governance and evidence",
+   "guided",
+   "Basis labels, assumptions register, evidence register and approval states. Each company's workspace is encrypted with its password. No lineage or versioned data store."
+  ],
+  [
+   "Layer 6: Analytical intelligence",
+   "built",
+   "GHG inventory, Scope 3 in all 15 categories, energy audit with measures, CBAM table, targets, MACC, carbon price, risk, water, workforce, financed emissions, product footprint, and an interactive dashboard. No forecasting or benchmarking against peers."
+  ],
+  [
+   "Layer 7: Cross-engine decisioning",
+   "guided",
+   "The parts share data: the bills and the plant map feed the audit verdicts, the measures, the certificates and the reports; targets use the inventory; the cost curve uses the audit. Automated cross-engine optimisation is not built."
+  ],
+  [
+   "Layer 8: Reporting and deliverable factory",
+   "built",
+   "Sixteen report types and a master report, each downloadable as PDF, plus a calculation CSV. These are generated drafts in FriVis's own formats. They are not the official BRSR XBRL, the official CBAM template or BEE forms, and nothing is filed."
+  ],
+  [
+   "Layer 9: Continuous monitoring and improvement",
+   "gap",
+   "Not built. Each report is a one-off draft."
+  ],
+  [
+   "Engine 01: Climate and governance",
+   "guided",
+   "Materiality and risk register are built. Board governance records are not."
+  ],
+  [
+   "Engine 02: Carbon",
+   "built",
+   "Scope 1, 2 and all 15 Scope 3 categories with sourced factors, warming-potential library and spend-based factors."
+  ],
+  [
+   "Engine 03: Reporting and assurance",
+   "guided",
+   "BRSR, GRI, ISSB, CSRD and 22 other frameworks as readiness tables, plus the evidence register. No filing output and no data-point collection."
+  ],
+  [
+   "Engine 04: Environmental and social",
+   "guided",
+   "Water, air emissions, hazardous waste, workforce, safety, CSR and supplier tables are built from your figures. Biodiversity is a readiness table only."
+  ],
+  [
+   "Engine 05: Energy and carbon markets",
+   "guided",
+   "Plant network for any factory (supply, transformers, panels, compressors, chillers, furnaces, process steps joined as that plant is wired), a verdict on each utility, an energy balance against the bills, energy by process step, measures for every utility with the rule behind each number, desk energy audit report, PAT and ESCert position, CCTS credit position, M&V savings and power factor. No trading, no registry and no official BEE or CCTS submission."
+  ],
+  [
+   "Engine 06: Climate finance and risk",
+   "guided",
+   "Payback, NPV and IRR of energy measures, MACC, carbon price and a risk register. No scenario models and no financial forecasting."
+  ],
+  [
+   "Engine 07: Sector intelligence",
+   "guided",
+   "Nineteen sector plant starting points (steel, foundry, textile, plastics, engineering, food, pharma, buildings, cement, paper, chemicals, non-ferrous, glass, mining, data centre, sugar, auto, water, cold storage) and a blank map. 125 of 142 industries get a suggested start; the other 17 (power generation and grids, construction, waste, forestry, livestock and similar) begin on the blank map. Every industry produces a report and has at least one sector-specific measure. Green steel self-assessment against the published bands. Other sector calculation methods (cement clinker, aluminium and so on) are limited to flags and your own factors."
+  ],
+  [
+   "Engine 08: Corporate ESG strategy",
+   "guided",
+   "Targets, trajectory, MACC, carbon price and roadmap are built. A written transition plan is not generated."
+  ],
+  [
+   "Six approval states (generated to filed)",
+   "guided",
+   "Shown on every report. Only \"generated draft\" is set by FriVis, and moving forward is a person's job outside the app."
+  ],
+  [
+   "Phase 1: Indian manufacturing and MSME intelligence",
+   "guided",
+   "Rules and sector flags for India are built, plus PAT, CCTS, CSR and compliance calendar parts, the green steel self-assessment and the CBAM data pack. Sector calculators are limited."
+  ],
+  [
+   "Phase 2: Reporting and enterprise collaboration",
+   "gap",
+   "Not built."
+  ],
+  [
+   "Phase 3: Advanced technical and financial intelligence",
+   "gap",
+   "Not built."
+  ],
+  [
+   "Phase 4: Multi-sector expansion",
+   "guided",
+   "Intake covers every sector and country. Sector-specific calculation methods (steel, cement and so on) are still limited to flags and your own factors."
+  ],
+  [
+   "Section 5: Underlying data architecture",
+   "guided",
+   "Each company has its own encrypted workspace under its own username and password, kept in this browser and, where the published page allows it, in the owner's account. No multi-user editing. A forgotten password cannot be reset, because the data is encrypted with it."
+  ],
+  [
+   "Assumptions and missing-data path (your request)",
+   "built",
+   "When data is missing a report is still produced. Missing electricity or fuel is worked out from other data given (spend and price, plant-map rating, load and hours, plant-map fuel quantities) or taken from your own estimate, marked as such; otherwise it is left empty and listed as something to collect. No unsourced industry averages are used. Only fallbacks from outside: the world-average grid factor and the nearest India year, labelled screening value. Every report opens with its status (outline, screening, estimated or records) and an assumptions table."
+  ],
+  [
+   "Downloadable PDF for every report (your request)",
+   "built",
+   "Built. Saving depends on the viewer allowing downloads. Not testable in the build sandbox."
+  ],
+  [
+   "Upload of supporting documents (your request)",
+   "guided",
+   "Optional. Files are stored with the page for the owner and listed in the report. Electricity bills can be read from text, CSV or (on the published page) a photo, and every value is checked by you."
+  ],
+  [
+   "Interactive dashboard for the filled-in company (your request)",
+   "built",
+   "Scope split, months, Scope 3 categories, energy measures and framework status, with filters, hover and a table view."
+  ],
+  [
+   "Reference library for every question (your request)",
+   "built",
+   "Every question has a meaning, where to find it, and what to do without it. Opens under the question and as the Question guide."
+  ],
+  [
+   "Energy conservation measures in every energy audit (your request)",
+   "built",
+   "A mandatory measures section. Measures come from the equipment and industry you name. Savings are shown only where a calculator has the inputs."
+  ],
+  [
+   "One login per company, with that company's own dashboard (your request)",
+   "built",
+   "Create a company with a username and password; signing in opens that company's data, dashboard, plant, audit, reports and certificates. Other companies on the device stay separate. Cannot reset a forgotten password."
+  ],
+  [
+   "A plant map that fits any factory and any process flow (your request)",
+   "built",
+   "Add, remove and connect equipment so the map matches how that plant is wired; the process steps are a second view of the same plant. Verdicts, measures, reports and certificates follow the map, whatever it contains. Equipment types not in the list can be added as \"other\"."
+  ],
+  [
+   "Bill scanning that you confirm (your request)",
+   "built",
+   "Paste or load the bill, see each value with its source line, correct it, then confirm. Duplicate and double-count warnings. Photo reading needs the published page."
+  ],
+  [
+   "Verdict on every utility on the dashboard before the PDF (your request)",
+   "built",
+   "The Findings step lists each utility as working well, needs a look or under-performing, with the reason, the energy balance against the bills and the savings available, before the report is made."
+  ],
+  [
+   "Measures for every utility (your request)",
+   "built",
+   "Each piece of equipment gets measures with the rule or formula behind the saving; adding a cost gives payback, net present value and rate of return. Savings on the same equipment can overlap and are stated as such."
+  ],
+  [
+   "CBAM, CCTS, green steel and other certificates and filing packs (your request)",
+   "guided",
+   "Packs with what you have, what to collect and a self-assessment where a published method exists (green steel bands). FriVis prepares the evidence; it does not certify, verify or file anything."
+  ]
+ ],
+ "landscape": [
+  [
+   "GHG inventory (GHG Protocol Corporate Standard, Scope 1 and 2)",
+   "built",
+   "Calculated from sourced factors."
+  ],
+  [
+   "GHG Scope 3 (15 categories)",
+   "built",
+   "All 15 categories can be calculated: supplier figures, activity data, average-data with your factor, or spend-based with US EPA factors. Spend-based is the least accurate and is labelled so."
+  ],
+  [
+   "Energy audit with energy conservation measures",
+   "guided",
+   "Desk audit from your data. Not a site walk-through. Seven measure calculators."
+  ],
+  [
+   "BRSR and BRSR Core (SEBI, India)",
+   "guided",
+   "Applicability rule and readiness. The BRSR format itself and KPIs are not produced."
+  ],
+  [
+   "India carbon market (CCTS) and energy-scheme screening",
+   "guided",
+   "Screening only. No targets, credits or trading."
+  ],
+  [
+   "EU CBAM",
+   "guided",
+   "Per-tonne data pack and CSV. Not the official EU template. Importer declarations are filed in the EU registry, not here."
+  ],
+  [
+   "EU CSRD, ESRS and VSME",
+   "guided",
+   "Applicability and readiness. No data-point collection."
+  ],
+  [
+   "SBTi, CDP, ISSB, UK SRS, California SB 253 and SB 261, CSDDD, EUDR, India EPR, Digital Product Passport",
+   "guided",
+   "Readiness tables checked against sources found online. Not filings."
+  ],
+  [
+   "GRI, TNFD, EU Taxonomy, SFDR, PCAF, ISO 14064, ISO 50001, ISO 14001, LCA and EPD, RE100, EcoVadis, B Corp, GRESB, modern slavery statements, water",
+   "guided",
+   "Readiness tables written from general knowledge. Not checked against current sources. Check before relying on them."
+  ],
+  [
+   "SASB industry standards",
+   "gap",
+   "Not built."
+  ],
+  [
+   "Life-cycle assessment, product carbon footprint (ISO 14067), EPD generation",
+   "guided",
+   "Cradle-to-gate product footprint from a bill of materials. No full life-cycle assessment, no EPD or PCR generation."
+  ],
+  [
+   "Financed emissions (PCAF), insurance-associated emissions",
+   "guided",
+   "PCAF attribution and data-quality score per holding. Insurance-associated emissions are not built."
+  ],
+  [
+   "Water, biodiversity, air pollutants, hazardous waste, chemicals",
+   "guided",
+   "Water accounting, air emissions and hazardous waste from your figures. Biodiversity, chemicals and a live water-stress map are not built."
+  ],
+  [
+   "Workforce, safety, diversity, human rights, CSR (India Section 135)",
+   "guided",
+   "Safety rates, workforce mix and attrition, CSR Section 135 test and spend. Human rights due diligence and the CSR-1 form are not built."
+  ],
+  [
+   "Climate risk, scenario analysis, TCFD-style risk assessment, climate-adjusted finance",
+   "guided",
+   "Risk and opportunity register with scoring. No NGFS scenarios, no climate-adjusted valuation."
+  ],
+  [
+   "Targets, net-zero roadmaps, MACC, internal carbon price, transition plans",
+   "guided",
+   "Target path, MACC, internal carbon price and a roadmap. No formal transition plan and no SBTi submission."
+  ],
+  [
+   "Carbon credits, project design, MRV, registries and trading",
+   "guided",
+   "CCTS credit position from intensity targets. No project design, registry or trading."
+  ],
+  [
+   "PAT scheme and ESCerts, measurement and verification (IPMVP)",
+   "guided",
+   "ESCert position and IPMVP-style savings. No official PAT form, trading or verification."
+  ],
+  [
+   "Environmental clearances, consents, annual environmental statements, compliance calendar",
+   "guided",
+   "A compliance calendar with overdue and due-soon flags. No applications, no annual statement form."
+  ],
+  [
+   "Sustainability-linked and green finance (green bond and loan frameworks)",
+   "gap",
+   "Not built."
+  ],
+  [
+   "Assurance and verification (ISAE 3000 and 3410, ISO 14064-3)",
+   "gap",
+   "Evidence register only. FriVis does not assure or verify."
+  ],
+  [
+   "Supply chain: supplier questionnaires, procurement scoring",
+   "guided",
+   "Supplier coverage table by spend. No questionnaires are sent and no supplier portal exists."
+  ],
+  [
+   "Official filings (CBAM registry, SEBI filing, XBRL tagging)",
+   "gap",
+   "Not built. FriVis produces drafts a person reviews and files elsewhere."
+  ]
+ ]
+}
